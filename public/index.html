@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090d1a">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="EM-TECH-STUDIO استوديو رقمي مستقل لتطوير التطبيقات والألعاب والأدوات الذكية. اكتشف تطبيق العمارة لإدارة المباني واتحادات الملاك بسهولة.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="EM-TECH-STUDIO | تطبيقات وألعاب وأدوات">
   <meta property="og:description" content="أفكار ذكية. تجارب رقمية أبسط. تعرف على تطبيق العمارة ومشاريع EM-TECH-STUDIO.">
   <meta property="og:image" content="social-preview.svg">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,6 +47,64 @@
     @media(max-width:760px){.container{width:min(100% - 32px,540px)}.head-inner{min-height:70px}.brand-em{width:41px;height:41px;font-size:19px}.brand-copy strong{font-size:16px}.menu-btn{display:flex}.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}.nav{display:none;position:absolute;left:15px;right:15px;top:76px;padding:16px;background:#16213a;border:1px solid rgba(191,208,246,.2);border-radius:18px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:2px}.nav.open{display:flex}.nav a{font-size:14px;padding:11px 12px;border-radius:9px}.nav a:hover{background:#1b2d49}.nav .nav-contact{margin-top:6px;text-align:center}.section{padding:63px 0}.hero{display:flex;flex-direction:column;gap:10px;padding:49px 0 20px;min-height:auto}.hero h1{font-size:clamp(34px,9vw,47px);letter-spacing:-.7px}.hero-desc{font-size:14px}.hero-proof{margin-top:27px;gap:18px}.hero-art{width:100%;height:485px;transform:scale(.83);margin:-25px 0 -35px}.tag-one{right:-4%}.tag-two{left:-4%}.tag-three{right:-5%}.section-top{margin-bottom:22px}.section-top h2{font-size:28px}.index-tag{display:none}.featured{grid-template-columns:1fr}.featured-content{padding:30px 22px}.featured-visual{border-right:0;border-top:1px solid var(--line);min-height:300px}.visual-pane{transform:rotate(2deg) scale(.90)}.split-cards,.about-grid{grid-template-columns:1fr}.category-card{min-height:265px}.about-visual{min-height:290px;order:2}.about-text{order:1}.contact-wrap{padding:32px 25px;flex-direction:column;align-items:flex-start}.footer-inner{align-items:flex-start;flex-direction:column}.feature-list{grid-template-columns:1fr}}
     @media(max-width:380px){.container{width:calc(100% - 26px)}.hero-art{transform:scale(.71);margin:-50px 0 -65px}.btn{font-size:12px;padding:12px 16px}.hero-proof{gap:12px}.proof{gap:7px}.proof small{font-size:10px}.floating-tag{font-size:11px}.app-id h3{font-size:25px}}
     @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.phone,.floating-tag{animation:none}.btn{transition:none}}
+  
+    /* Light, colorful card-led design */
+    :root{--bg:#fff;--panel:#fff;--panel2:#f7f9ff;--text:#18263b;--muted:#53667e;--line:#e4eaf4;--cyan:#117e9a;--purple:#7155cb;--lime:#1c916d;--shadow:0 18px 45px rgba(35,61,100,.09);color-scheme:light}
+    body{background:#fff;color:var(--text)}
+    body::before{height:820px;background:radial-gradient(ellipse 50% 40% at 82% 18%,rgba(78,177,255,.11),transparent 80%),radial-gradient(ellipse 42% 34% at 10% 28%,rgba(141,114,255,.10),transparent 80%)}
+    body::after{opacity:.35;background-size:72px 72px;background-image:linear-gradient(rgba(60,110,165,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(60,110,165,.045) 1px,transparent 1px)}
+    .site-header{background:rgba(255,255,255,.94);border-color:#edf0f6;box-shadow:0 4px 22px rgba(40,69,99,.035)}
+    .nav a{color:#425672}.nav a:hover,.nav a.active{color:#157caa}
+    .nav .nav-contact{background:#edf8ff;border-color:#ccebf9;color:#176f93}
+    .eyebrow{background:#edf9ff;border-color:#cdeeff;color:#147899}
+    .eyebrow .dot{background:#1ca8cf;box-shadow:0 0 10px rgba(36,165,200,.25)}
+    .gradient-text{background:linear-gradient(105deg,#127fbd,#3266c6 55%,#8054c8);-webkit-background-clip:text;background-clip:text}
+    .hero-desc,.section-top p,.featured-content>p,.category-card p,.about-text p,.contact-wrap p{color:#526780}
+    .btn-primary{background:linear-gradient(115deg,#1978c3,#5b58dc);color:white;box-shadow:0 12px 25px rgba(50,91,202,.18)}
+    .btn-secondary{background:white;color:#285783;border-color:#d3e1f0;box-shadow:0 4px 12px rgba(54,85,135,.05)}
+    .proof-icon{background:#eaf8ff;border-color:#cdeafa;color:#167fa9}
+    .proof strong{color:#263a50}.proof small{color:#64798f}
+    .halo{background:radial-gradient(circle,rgba(114,165,238,.18),rgba(118,139,218,.08) 48%,transparent 70%)}
+    .halo-ring,.halo-ring::after{border-color:rgba(77,129,209,.15)}
+    .floating-tag{background:rgba(255,255,255,.97);color:#253955;border-color:#dce8f5;box-shadow:0 12px 30px rgba(37,66,112,.10)}
+    .floating-tag .f-icon{background:#e8f9ff;color:#167eb2}
+    .tag-three .f-icon{background:#f1eaff;color:#7954c4}
+    .section-top .eyelabel{color:#167aa9}.index-tag{color:#8095af}
+    .featured{background:#fff;border:1px solid #dfe9f5;box-shadow:0 20px 54px rgba(37,64,110,.075)}
+    .featured::after{background:rgba(117,203,247,.1)}
+    .featured-content .state{color:#237a5a;background:#e9f8f0;border-color:#cbeedc}
+    .featured-content .state b{background:#30ae75}
+    .app-id small{color:#72849b}
+    .feature-pills span{background:#f2f8ff;border-color:#d8e9f9;color:#275d87}
+    .featured-visual{background:radial-gradient(circle at 45% 35%,rgba(107,178,242,.22),transparent 72%),linear-gradient(130deg,#f1f8ff,#f6f2ff);border-right-color:#e3eaf4}
+    .featured-visual::after{border-color:rgba(80,139,215,.21)}
+    .visual-pane{background:rgba(255,255,255,.95);border-color:#d6e4f5;box-shadow:0 22px 44px rgba(54,78,134,.13)}
+    .visual-top{border-bottom-color:#e7ecf4}.dots i{background:#b8cadc}
+    .chart-area{border-bottom-color:#e1e8f2}.chart-badge{background:#eaf3ff;border-color:#dbe9f7}
+    .chart-badge b{background:#75a0d0}.chart-badge span{background:#b6c9df}
+    .category-card{background:#fff;border-color:#e3eaf3;box-shadow:0 12px 35px rgba(39,69,114,.065);color:#1f3148}
+    .category-card:nth-child(1){background:linear-gradient(145deg,#fff,#faf4ff);border-color:#e9dcff}
+    .category-card:nth-child(2){background:linear-gradient(145deg,#fff,#effbff);border-color:#d3eef7}
+    .category-card::before{background:rgba(148,112,229,.085)}.category-card.tools-card::before{background:rgba(65,190,223,.1)}
+    .category-icon{background:#f2eaff;color:#7450c4;border-color:#e5d6ff}
+    .tools-card .category-icon{background:#e5f8ff;color:#1282b0;border-color:#ccecf7}
+    .soon{background:#fff;color:#6a7b92;border-color:#e2e7ef}
+    .about-visual{background:radial-gradient(circle at 50% 50%,rgba(99,183,240,.15),transparent 70%),linear-gradient(145deg,#f2f8ff,#f9f3ff);border-color:#dce9f5}
+    .about-visual::before,.about-visual::after{border-color:#cbdff3}
+    .about-label{color:#7090ae}.about-text strong{color:#244b72 !important}
+    .about-point{color:#2f4967}.about-check{background:#e6f7fe;color:#147fa6}
+    .contact-wrap{background:linear-gradient(110deg,#eaf8ff,#f4f1ff);border-color:#d9e9f7}
+    .contact-wrap h2{color:#203856}.contact-wrap p{color:#506b86}
+    .footer{border-color:#e6edf6}.footer p{color:#73849a}.footer-links{color:#506980}.footer-links a:hover{color:#0878b0}
+    dialog{background:#fff;color:#1a2c43;border-color:#d7e4f2;box-shadow:0 26px 75px rgba(24,47,84,.19)}
+    dialog::backdrop{background:rgba(24,39,63,.42)}
+    .dialog-head,.dialog-note{border-color:#e4ebf5}.dialog-body p,.dialog-note{color:#546981}
+    .close-modal{background:#f4f7fb;color:#263d59;border-color:#dbe6f2}
+    .feature-list div{background:#f5f9ff;border-color:#e0e9f4;color:#314c69}
+    .nav.open{background:#fff;border-color:#e1e8f1;box-shadow:0 15px 35px rgba(30,61,101,.12)}
+    .nav a:hover{background:#eef7ff}
+    @media(max-width:760px){.featured-visual{border-top-color:#e0e9f4}.featured-content{padding:33px 23px}.hero{padding-top:39px}}
+
   </style>
 </head>
 <body>
@@ -77,9 +135,9 @@
       </section>
     </div>
     <section class="section" id="apps" aria-labelledby="appsTitle"><div class="container"><div class="section-top"><div><span class="eyelabel">01 / OUR APPS</span><h2 id="appsTitle">تطبيقات بتسهّل حياتك</h2><p>بنطور أدوات عملية تحل مشاكل حقيقية، وبنركز على البساطة في كل خطوة.</p></div><span class="index-tag">FEATURED PROJECT</span></div>
-      <article class="featured"><div class="featured-content"><span class="state"><b></b>قيد الاختبار على Google Play</span><div class="app-id"><div class="app-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M6 52h52" stroke="#ecfeff" stroke-width="3" stroke-linecap="round"/><rect x="8" y="25" width="15" height="27" rx="2" fill="#183a69"/><rect x="23" y="10" width="22" height="42" rx="2" fill="#17355d"/><rect x="45" y="19" width="12" height="33" rx="2" fill="#183a69"/><path d="M29 18h4m5 0h1M29 26h4m5 0h1M29 34h4m5 0h1M15 32v4m0 7v3m35-20v4m0 6v4" stroke="#c7faff" stroke-width="2.4" stroke-linecap="round"/><rect x="31" y="42" width="7" height="10" fill="#70dce8"/></svg></div><div><h3>العمارة</h3><small>EL OMARA · BUILDING MANAGEMENT</small></div></div><p>تطبيق لإدارة العمارات واتحادات الملاك في مصر. بيساعد المدير والسكان يتابعوا التحصيلات والمصروفات والصيانة والإعلانات والاستطلاعات من مكان واحد، بدل الورق والرسائل المتفرقة.</p><div class="feature-pills"><span>إدارة التحصيلات</span><span>المصروفات والصيانة</span><span>إشعارات للسكان</span><span>استطلاعات رأي</span><span>تقارير مالية</span></div><div class="actions"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.bunyan.residential" target="_blank" rel="noopener noreferrer" aria-label="فتح صفحة تحميل تطبيق العمارة على Google Play">تحميل العمارة من Google Play ↗</a><button class="btn btn-secondary" type="button" id="openAppDetails">اكتشف مميزات العمارة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg></button></div></div>
+      <article class="featured"><div class="featured-content"><span class="state"><b></b>تطبيق لإدارة العمارات</span><div class="app-id"><div class="app-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M6 52h52" stroke="#ecfeff" stroke-width="3" stroke-linecap="round"/><rect x="8" y="25" width="15" height="27" rx="2" fill="#183a69"/><rect x="23" y="10" width="22" height="42" rx="2" fill="#17355d"/><rect x="45" y="19" width="12" height="33" rx="2" fill="#183a69"/><path d="M29 18h4m5 0h1M29 26h4m5 0h1M29 34h4m5 0h1M15 32v4m0 7v3m35-20v4m0 6v4" stroke="#c7faff" stroke-width="2.4" stroke-linecap="round"/><rect x="31" y="42" width="7" height="10" fill="#70dce8"/></svg></div><div><h3>العمارة</h3><small>EL OMARA · BUILDING MANAGEMENT</small></div></div><p>تطبيق لإدارة العمارات واتحادات الملاك في مصر. بيساعد المدير والسكان يتابعوا التحصيلات والمصروفات والصيانة والإعلانات والاستطلاعات من مكان واحد، بدل الورق والرسائل المتفرقة.</p><div class="feature-pills"><span>إدارة التحصيلات</span><span>المصروفات والصيانة</span><span>إشعارات للسكان</span><span>استطلاعات رأي</span><span>تقارير مالية</span></div><div class="actions"><a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=app.bunyan.residential" target="_blank" rel="noopener noreferrer" aria-label="فتح صفحة تحميل تطبيق العمارة على Google Play">تحميل العمارة من Google Play ↗</a><button class="btn btn-secondary" type="button" id="openAppDetails">اكتشف مميزات العمارة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg></button></div></div>
         <div class="featured-visual" aria-label="رسم توضيحي للوحة تقارير مالية في التطبيق"><div class="visual-shimmer"></div><div class="visual-pane"><div class="visual-top"><strong>نظرة عامة على العمارة</strong><div class="dots"><i></i><i></i><i></i></div></div><div class="chart-area"><div class="bar" style="height:49%"></div><div class="bar" style="height:70%"></div><div class="bar" style="height:59%"></div><div class="bar" style="height:86%"></div><div class="bar" style="height:68%"></div><div class="bar" style="height:96%"></div></div><div class="chart-footer"><div class="chart-badge"><b></b><span></span></div><div class="chart-badge"><b></b><span></span></div><div class="chart-badge"><b></b><span></span></div></div></div></div>
-      </article><p style="font-size:11px;color:#8095b6;margin:13px 4px 0">* الرسومات المعروضة للتوضيح وليست صورًا فعلية من واجهات التطبيق. رابط Google Play متاح أعلاه؛ إمكانية التحميل تعتمد على حالة نشر التطبيق وبلد المستخدم.</p></div></section>
+      </article><p style="font-size:11px;color:#8095b6;margin:13px 4px 0">* الرسومات المعروضة للتوضيح وليست صورًا فعلية من واجهات التطبيق.</p></div></section>
     <section class="section" style="padding-top:25px" aria-labelledby="moreTitle"><div class="container"><div class="section-top"><div><span class="eyelabel">02 / WHAT'S NEXT</span><h2 id="moreTitle">لسه عندنا أفكار كتير</h2><p>الاستوديو بيكبر خطوة بخطوة. الأقسام دي هتضم مشاريعنا الجديدة أول ما تكون جاهزة.</p></div></div><div class="split-cards"><article class="category-card" id="games"><span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 12 4 0m-2-2v4m7-2h.01M18 10h.01"/><path d="M6.2 6.7h11.6c2.1 0 3.5 1.7 4.1 4.3l.9 3.8c.7 2.8-2.2 5.1-4.6 3.5l-2.8-1.8H8.6l-2.8 1.8C3.4 20 0.5 17.7 1.2 14.9l.9-3.8c.6-2.6 2-4.4 4.1-4.4Z"/></svg></span><h3>الألعاب</h3><p>مساحة لألعاب خفيفة ومسلية وأفكار مختلفة. تابع القسم علشان تعرف أول إصدار.</p><div class="category-footer"><span class="soon">مشاريع قادمة</span><span class="symbol">GAMES</span></div></article><article class="category-card tools-card" id="tools"><span class="category-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4l-5.7 5.7a2.1 2.1 0 0 0 3 3l5.7-5.7a5 5 0 0 0 6.4-6.4L15 12l-3-3 2.7-2.7Z"/><path d="m14 5 5-4 4 4-4 5"/></svg></span><h3>الأدوات</h3><p>أدوات رقمية بسيطة، تختصر الوقت وتساعدك تنجز مهامك اليومية بسهولة.</p><div class="category-footer"><span class="soon">مشاريع قادمة</span><span class="symbol">TOOLS</span></div></article></div></div></section>
     <section class="section" id="about" aria-labelledby="aboutTitle"><div class="container about-grid"><div class="about-visual" aria-hidden="true"><span class="about-big">EM</span><span class="about-label">DESIGN · BUILD · IMPROVE</span></div><div class="about-text"><span class="eyelabel" style="font:700 12px Outfit,Arial,sans-serif;letter-spacing:3px;color:var(--cyan)">03 / ABOUT THE DEVELOPER</span><h2 id="aboutTitle">ورا كل فكرة،<br><span class="gradient-text">فيه حاجة تستاهل تتعمل.</span></h2><p><strong style="color:#e9f5ff">EM-TECH-STUDIO</strong> استوديو رقمي مستقل أسسه <strong style="color:#e9f5ff">عماد محمد</strong>، بهدف تقديم تطبيقات وألعاب وأدوات عملية بتجمع بين التصميم المريح والفكرة المفيدة.</p><p>أول مشاريع الاستوديو المعروضة هنا هو تطبيق <strong style="color:#e9f5ff">العمارة</strong>، لتبسيط إدارة العقارات والتواصل بين اتحاد الملاك والسكان. وطموحنا إن قائمة المشاريع تكبر مع الوقت.</p><div class="about-points"><span class="about-point"><span class="about-check">✓</span>نبدأ من مشكلة حقيقية</span><span class="about-point"><span class="about-check">✓</span>نهتم بسهولة الاستخدام</span><span class="about-point"><span class="about-check">✓</span>نطوّر ونحسّن باستمرار</span></div></div></div></section>
     <section class="section" id="contact" style="padding-top:10px;padding-bottom:90px" aria-labelledby="contactTitle"><div class="container"><div class="contact-wrap"><div><span class="eyelabel" style="font:700 12px Outfit,Arial,sans-serif;letter-spacing:3px;color:#7ee4f2">LET'S CONNECT</span><h2 id="contactTitle">عندك فكرة؟ تابع رحلتنا.</h2><p>هنا هتلاقي أخبار مشاريعنا الجديدة. وتقدر تشوف حساب المطور على GitHub وتتابع أعمال الاستوديو.</p></div><a class="btn btn-primary" href="https://github.com/emadmedo19" rel="noopener noreferrer" target="_blank">صفحة المطور على GitHub <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.11.76-.24.76-.53v-2.07c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.71 2.6 1.22 3.24.93.1-.72.39-1.22.71-1.5-2.47-.29-5.07-1.24-5.07-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .93-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.14-1.44 3.07-1.14 3.07-1.14.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3 0 4.3-2.6 5.24-5.08 5.52.4.35.75 1.04.75 2.1v3.12c0 .3.2.65.77.53A11.2 11.2 0 0 0 12 .8Z"/></svg></a></div></div></section>
